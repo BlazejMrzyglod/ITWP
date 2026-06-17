@@ -1,0 +1,5 @@
+Model,Test Accuracy,Top-3 Accuracy,Test Loss,Best Val Acc,Macro F1,Train Time (min),Parameters (M)
+Custom CNN,0.4771,0.7672,1.9143,0.5105,0.4661,157.3169,2.7606
+MobileNetV2,0.599,0.8498,1.6183,0.6051,0.5966,154.7109,3.0555
+EfficientNetB0,0.6615,0.8859,1.5056,0.6555,0.6486,180.7046,4.847
+ResNet50,0.6841,0.891,1.4507,0.7178,0.6506,261.8795,24.7784
